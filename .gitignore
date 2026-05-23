@@ -1,0 +1,33 @@
+# Build output
+*.o
+*.a
+*.lib
+*.axf
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.d
+
+# Keil MDK
+*.uvguix.*
+*.scvd
+Listings/
+Objects/
+
+# IAR
+*.dep
+Debug/
+Release/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/

@@ -1,0 +1,61 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.35.0.0
+Copyright (C) 2021 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 123 123, 123, LIC=TIVNB-2HA2Q-74FS0-B9BGY-4LU2H-XGC8S
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.35.0.2
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARM.DLL V5.35.0.0
+Dialog DLL:      DARMP3.DLL 
+<h2>Project:</h2>
+C:\Users\52557\OneDrive\HIMATECH\HorseWellbeing\BK3633_DesignKit_V06_220F\projects\app_gatt_all_roles\prj3633.uvproj
+Project File Date:  06/26/2023
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'Target1'
+compiling main.c...
+app\src\main.c(656): warning:  #188-D: enumerated type mixed with another type
+  									res = http_upd_rsp -0x64;
+app\src\main.c(733): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "char *__restrict__"
+  							strncpy(dat_buff +CGPS_INFO_HEAD_IDX,cgpsinfo_buff,sizeof(cgpsinfo_buff));
+app\src\main.c: 2 warnings, 0 errors
+linking...
+..\..\src\system\all_roles_app_link_1.txt(60): warning: L6314W: No section matches pattern *(ke_heap).
+Program Size: Code=63628 RO-data=3992 RW-data=416 ZI-data=41772  
+Finished: 0 information, 1 warning and 0 error messages.
+After Build - User command #1: fromelf --bin --output .\output\app\bk3633_app.bin .\obj\bk3633_app.axf
+After Build - User command #2: .\output\translate.bat
+C:\Users\52557\OneDrive\HIMATECH\HorseWellbeing\BK3633_DesignKit_V06_220F\projects\app_gatt_all_roles>.\output\BinConvert  -oad .\output\boot\bk3633_boot.bin  .\output\stack\bk3633_stack.bin  .\output\app\bk3633_app.bin -m 0x1f00 -l 0x2c400-v 0x00022 -rom_v 0x000F -e 00000000 00000000 00000000 00000000 
+you do not appoint version information default:0x833
+cmd_bin_oad.stack_file_addr :0x1f00
+binary version hex:0x833; dec:2099
+Arm Image Binary will be converted to OAD format binary file.....
+cmd_bin_oad.stack_file_addr=1f00
+boot_bin_len=167c
+add stack bin start
+        Encrypt Seccessfully!
+        File Size: 0x40b46
+oad_stack_app_bin_len=3eb00
+oad_app_bin_len=11bb0
+7a 98 6d 30 33 08 ec 46 42 42 42 42 ff ff 0f 00 /**< @CREATE_FILE_SUCCESS */
+/**< @Download flash file:.\output\app\bk3633_app_merge_crc.bin
+/**< @OAD file :.\output\app\bk3633_app_stack_oad.bin,CRC = 0x1df3fb90
+/**< @OAD file :.\output\app\bk3633_app_oad.bin,CRC = 0x306d987a
+/**< @author <gang.cheng@bekencorp.com> */
+/**< @version v0.3 */
+".\obj\bk3633_app.axf" - 0 Error(s), 3 Warning(s).
+Build Time Elapsed:  00:00:07
+</pre>
+</body>
+</html>
